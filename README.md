@@ -1,10 +1,5 @@
 Quantum-6G Vehicle Operating System (Q-6G VOS)
 
-https://img.shields.io/badge/Q--6G%20VOS-v2.0-blue
-https://img.shields.io/badge/License-Apache%202.0-green
-https://img.shields.io/badge/Quantum-Ready-purple
-https://img.shields.io/badge/6G-Connected-teal
-https://img.shields.io/badge/Safety-ASIL%20D-red
 
 🌟 Next-Generation Autonomous Vehicle Operating System
 
